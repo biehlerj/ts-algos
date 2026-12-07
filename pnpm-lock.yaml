@@ -16,8 +16,8 @@ importers:
         specifier: 16.10.0
         version: 16.10.0(@babel/traverse@7.29.12(supports-color@8.1.1))(@types/node@26.6.11)(@typescript-eslint/parser@5.62.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(debug@4.4.3(supports-color@8.1.1))(eslint-config-prettier@8.10.2(eslint@8.57.1(supports-color@8.1.1)))(eslint@8.57.1(supports-color@8.1.1))(nx@24.1.0(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)
       '@nx/jest':
-        specifier: 24.1.0
-        version: 24.1.0(@babel/traverse@7.29.12(supports-color@8.1.1))(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(jest@30.5.2(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@5.9.3)))(nx@24.1.0(typescript@5.9.3))(supports-color@8.1.1)(ts-jest@29.4.15(@babel/core@7.29.7(supports-color@8.1.1))(@jest/transform@30.5.2(supports-color@8.1.1))(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(jest-util@30.5.1)(jest@30.5.2(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@5.9.3)))(typescript@5.9.3))(ts-node@10.9.2(@types/node@26.6.11)(typescript@5.9.3))(typescript@5.9.3)
+        specifier: 24.1.1
+        version: 24.1.1(@babel/traverse@7.29.12(supports-color@8.1.1))(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(jest@30.5.2(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@5.9.3)))(nx@24.1.0(typescript@5.9.3))(supports-color@8.1.1)(ts-jest@29.4.15(@babel/core@7.29.7(supports-color@8.1.1))(@jest/transform@30.5.2(supports-color@8.1.1))(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(jest-util@30.5.1)(jest@30.5.2(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@5.9.3)))(typescript@5.9.3))(ts-node@10.9.2(@types/node@26.6.11)(typescript@5.9.3))(typescript@5.9.3)
       '@nx/js':
         specifier: 24.0.6
         version: 24.0.6(@babel/traverse@7.29.12(supports-color@8.1.1))(nx@24.1.0(typescript@5.9.3))(supports-color@8.1.1)
@@ -985,11 +985,6 @@ packages:
     peerDependencies:
       nx: '>= 23 <= 25 || ^24.0.0-0'
 
-  '@nx/devkit@24.1.0':
-    resolution: {integrity: sha512-PTKU2Er+++6KBcNe6+RWUt/FYs6snrxRW/k8pPIv3dl6Lrp2eObdRjnq1r5zjvsjDvDJ/CYDesQ4hPgSnk9mQg==}
-    peerDependencies:
-      nx: '>= 23 <= 25 || ^24.0.0-0'
-
   '@nx/devkit@24.1.1':
     resolution: {integrity: sha512-tjCi/nz6ehYAq826lzwUYCLwJh7pCJXWtUr/RpVMsnmtauqDLoO7tTyXA13UXnyjwA4I6B8TjGs0g4hhAGHHhQ==}
     peerDependencies:
@@ -1013,8 +1008,8 @@ packages:
       '@zkochan/js-yaml':
         optional: true
 
-  '@nx/jest@24.1.0':
-    resolution: {integrity: sha512-7J4T5emjqtvCIcV4YGgAm4xgCh9eNtvDmEliZ/JA450i6JAjFedfIVw/wbRDIgMKyyP5MIiq8dWSH0NjX2myHg==}
+  '@nx/jest@24.1.1':
+    resolution: {integrity: sha512-2mqLq7anSkP3pOEIYWnEJpQvP0nCu0Gd4VKVKIl1mVb7R0MRoHrosGGmOMcWCg53hHY2vZS0xF1Z+KwRghkWoA==}
     peerDependencies:
       jest: ^29.0.0 || ^30.0.0
       ts-jest: ^29.0.0
@@ -1054,11 +1049,11 @@ packages:
       verdaccio:
         optional: true
 
-  '@nx/js@24.1.0':
-    resolution: {integrity: sha512-erojuYFpMwNdvm9lvqb/YwmSPf9U7i095m7ESKVQELXFExauINXkCxdln4hbAPlLUmhqYlllojuCz60RI5p3pQ==}
+  '@nx/js@24.1.1':
+    resolution: {integrity: sha512-cl5EYxMdjq/uQcZ1wxILaeN2Ojiz69naq51eBz+DcZ8dv7G8a8jprFtAiXNAyH2kopt2r3twcJGXj/kC87ysOQ==}
     peerDependencies:
       '@swc/cli': '>=0.6.0 <0.9.0'
-      nx: 24.1.0
+      nx: 24.1.1
       typescript: ^5.8.0 || ^6.0.0
       verdaccio: ^6.0.5 || ^7.0.0
     peerDependenciesMeta:
@@ -1372,9 +1367,6 @@ packages:
 
   '@nx/workspace@24.0.6':
     resolution: {integrity: sha512-kOANsH9ks4A+s4iD7IgHpYhdk2tX5PPUxrQg5fuSWOdc/t9LmQjp/2e9HnKbzszp1i+vjl/1E/sPcLRU5U/Ztg==}
-
-  '@nx/workspace@24.1.0':
-    resolution: {integrity: sha512-R2pviTuczkhskBPzp1knHTeaThm5knV9hXaAWNnKJ1fYxfemmZfusRSAVX9dIxxk1Y8SHRKV1m72Uc6DNTyIMw==}
 
   '@nx/workspace@24.1.1':
     resolution: {integrity: sha512-IiijJ07lm6kKAbnyUG0/p+oVJyHI1IKYFwp62QW2fXBNZCvL2SLUkylsPRCemICGYK78UhxE4DmgOlZvYiceIg==}
@@ -5197,7 +5189,7 @@ snapshots:
       tslib: 2.9.1
       yargs-parser: 21.1.1
 
-  '@nx/devkit@24.1.0(nx@24.1.0(typescript@5.9.3))':
+  '@nx/devkit@24.1.1(nx@24.1.0(typescript@5.9.3))':
     dependencies:
       ejs: 5.0.1
       minimatch: 11.0.8
@@ -5263,10 +5255,10 @@ snapshots:
       - supports-color
       - verdaccio
 
-  '@nx/jest@24.1.0(@babel/traverse@7.29.12(supports-color@8.1.1))(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(jest@30.5.2(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@5.9.3)))(nx@24.1.0(typescript@5.9.3))(supports-color@8.1.1)(ts-jest@29.4.15(@babel/core@7.29.7(supports-color@8.1.1))(@jest/transform@30.5.2(supports-color@8.1.1))(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(jest-util@30.5.1)(jest@30.5.2(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@5.9.3)))(typescript@5.9.3))(ts-node@10.9.2(@types/node@26.6.11)(typescript@5.9.3))(typescript@5.9.3)':
+  '@nx/jest@24.1.1(@babel/traverse@7.29.12(supports-color@8.1.1))(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(jest@30.5.2(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@5.9.3)))(nx@24.1.0(typescript@5.9.3))(supports-color@8.1.1)(ts-jest@29.4.15(@babel/core@7.29.7(supports-color@8.1.1))(@jest/transform@30.5.2(supports-color@8.1.1))(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1))(jest-util@30.5.1)(jest@30.5.2(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@5.9.3)))(typescript@5.9.3))(ts-node@10.9.2(@types/node@26.6.11)(typescript@5.9.3))(typescript@5.9.3)':
     dependencies:
-      '@nx/devkit': 24.1.0(nx@24.1.0(typescript@5.9.3))
-      '@nx/js': 24.1.0(@babel/traverse@7.29.12(supports-color@8.1.1))(nx@24.1.0(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)
+      '@nx/devkit': 24.1.1(nx@24.1.0(typescript@5.9.3))
+      '@nx/js': 24.1.1(@babel/traverse@7.29.12(supports-color@8.1.1))(nx@24.1.0(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@5.9.3)
       identity-obj-proxy: 3.0.0
       jest-config: 30.5.2(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@26.6.11)(typescript@5.9.3))
@@ -5462,7 +5454,7 @@ snapshots:
       - nx
       - supports-color
 
-  '@nx/js@24.1.0(@babel/traverse@7.29.12(supports-color@8.1.1))(nx@24.1.0(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)':
+  '@nx/js@24.1.1(@babel/traverse@7.29.12(supports-color@8.1.1))(nx@24.1.0(typescript@5.9.3))(supports-color@8.1.1)(typescript@5.9.3)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/plugin-proposal-decorators': 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
@@ -5474,8 +5466,8 @@ snapshots:
       '@babel/preset-env': 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/preset-typescript': 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/runtime': 7.29.10
-      '@nx/devkit': 24.1.0(nx@24.1.0(typescript@5.9.3))
-      '@nx/workspace': 24.1.0(typescript@5.9.3)
+      '@nx/devkit': 24.1.1(nx@24.1.0(typescript@5.9.3))
+      '@nx/workspace': 24.1.1(typescript@5.9.3)
       '@zkochan/js-yaml': 0.0.7
       babel-plugin-const-enum: 1.2.0(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       babel-plugin-macros: 3.1.0
@@ -5701,21 +5693,6 @@ snapshots:
     transitivePeerDependencies:
       - '@swc-node/register'
       - '@swc/core'
-
-  '@nx/workspace@24.1.0(typescript@5.9.3)':
-    dependencies:
-      '@nx/devkit': 24.1.0(nx@24.1.0(typescript@5.9.3))
-      '@zkochan/js-yaml': 0.0.7
-      chalk: 4.1.2
-      nx: 24.1.0(typescript@5.9.3)
-      picomatch: 4.0.7
-      semver: 7.8.6
-      tslib: 2.9.1
-      yargs-parser: 21.1.1
-    transitivePeerDependencies:
-      - '@swc-node/register'
-      - '@swc/core'
-      - typescript
 
   '@nx/workspace@24.1.1(typescript@5.9.3)':
     dependencies:
